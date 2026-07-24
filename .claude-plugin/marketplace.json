@@ -1,0 +1,13 @@
+{
+  "name": "acm-marketplace",
+  "owner": {
+    "name": "oochii-c"
+  },
+  "plugins": [
+    {
+      "name": "acm",
+      "source": "./",
+      "description": "All Communication Max — 광고 운영 클라이언트 커뮤니케이션(성과 보고·예산 조정·이슈 공유) 초안을 상황별 톤으로 잡아주는 플러그인."
+    }
+  ]
+}
