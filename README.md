@@ -1,5 +1,9 @@
 # ACM — All Communication Max
 
+![version](https://img.shields.io/badge/version-0.1.0-1949a3)
+![license](https://img.shields.io/badge/license-MIT-d5251f)
+![claude code](https://img.shields.io/badge/Claude%20Code-plugin-f4c400)
+
 광고 운영 클라이언트 커뮤니케이션 초안을 상황별 톤으로 잡아주는 Claude Code 플러그인.
 성과 데이터·상황만 주면 바로 검토 가능한 메일 초안이 나온다. **발송은 안 함 — 초안만.**
 
