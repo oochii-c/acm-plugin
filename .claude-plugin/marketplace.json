@@ -1,5 +1,6 @@
 {
   "name": "acm-marketplace",
+  "description": "광고 운영 클라이언트 커뮤니케이션 도구 모음. 현재 ACM 플러그인 제공.",
   "owner": {
     "name": "oochii-c"
   },
